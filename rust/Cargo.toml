@@ -1,16 +1,16 @@
 [package]
 name = "opentelemetry-wasi"
-version = "0.27.1"
+version = "0.27.2"
 edition = "2021"
 
 [dependencies]
 anyhow = { workspace = true }
 opentelemetry = { workspace = true }
 opentelemetry_sdk = { workspace = true }
-tracing = { workspace = true }
-tracing-opentelemetry = { workspace = true }
+tracing = "0.1.45"
+tracing-opentelemetry = "0.34.0"
 tracing-subscriber = { workspace = true }
-wit-bindgen = "0.63.0"
+wit-bindgen = "0.64.1"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
 base64 = "0.23.1"
@@ -21,11 +21,11 @@ members = []
 
 [workspace.dependencies]
 anyhow = "1.0.104"
-opentelemetry = { version = "0.32.0" }
-opentelemetry_sdk = { version = "0.32.1", features = ["experimental_metrics_custom_reader", "logs"] }
-opentelemetry-appender-tracing = "0.32.0"
-tracing = "0.1.44"
-tracing-opentelemetry = "0.33.0"
+opentelemetry = { version = "0.33.1" }
+opentelemetry_sdk = { version = "0.33.1", features = ["experimental_metrics_custom_reader", "logs"] }
+opentelemetry-appender-tracing = "0.33.0"
+tracing = "0.1.45"
+tracing-opentelemetry = "0.34.0"
 tracing-subscriber = "0.3.23"
 
 [features]
